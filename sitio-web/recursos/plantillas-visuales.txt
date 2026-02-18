@@ -1,0 +1,51 @@
+PLANTILLAS VISUALES - Curso: Creación de Páginas Web para Emprendedores
+UNIB.E - Universidad Iberoamericana del Ecuador
+=========================================================================
+
+PALETAS DE COLORES POR TIPO DE NEGOCIO
+────────────────────────────────────────
+
+1. PROFESIONAL / CONSULTORÍA
+   • Principal:   #1e3a5f (azul oscuro)
+   • Secundario:  #2d7dd2 (azul brillante)
+   • Acento:      #f4d03f (dorado)
+   • Fondo:       #f8f9fa (gris claro)
+
+2. SALUD / BIENESTAR
+   • Principal:   #2ecc71 (verde fresco)
+   • Secundario:  #1abc9c (turquesa)
+   • Acento:      #ffffff (blanco)
+   • Fondo:       #eafaf1 (verde muy claro)
+
+3. MODA / ESTÉTICA / BELLEZA
+   • Principal:   #8e44ad (púrpura elegante)
+   • Secundario:  #f39c12 (naranja dorado)
+   • Acento:      #fdfefe (blanco puro)
+   • Fondo:       #fdf2f8 (rosado muy claro)
+
+4. GASTRONOMÍA / RESTAURANTE
+   • Principal:   #c0392b (rojo apetitoso)
+   • Secundario:  #e67e22 (naranja cálido)
+   • Acento:      #ffeaa7 (amarillo suave)
+   • Fondo:       #fef9f0 (crema)
+
+5. TECNOLOGÍA / STARTUP
+   • Principal:   #2c3e50 (gris oscuro)
+   • Secundario:  #3498db (azul vibrante)
+   • Acento:      #1abc9c (verde menta)
+   • Fondo:       #ecf0f1 (gris muy claro)
+
+COMBINACIONES TIPOGRÁFICAS RECOMENDADAS
+────────────────────────────────────────
+1. Moderna:      Montserrat (títulos) + Open Sans (cuerpo)
+2. Elegante:     Playfair Display (títulos) + Lato (cuerpo)
+3. Amigable:     Poppins (títulos) + Nunito (cuerpo)
+4. Profesional:  Raleway (títulos) + Roboto (cuerpo)
+5. Creativa:     Oswald (títulos) + Source Sans Pro (cuerpo)
+
+REGLAS DE USO:
+• Usa MÁXIMO 2 fuentes en tu web
+• Títulos: 32-48px | Subtítulos: 20-28px | Cuerpo: 14-16px
+• Usa tu color principal para elementos importantes (botones, títulos)
+• Usa tu color acento con moderación para llamar la atención
+• El fondo siempre debe tener alto contraste con el texto

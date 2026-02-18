@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creación de Páginas Web para Emprendedores</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1e2761;
+    --coral: #f96167;
+    --gold: #f9c74f;
+    --cream: #fdf6ec;
+    --white: #ffffff;
+    --dark: #0f1428;
+    --muted: #6b7280;
+    --card-bg: #ffffff;
+    --border: #e8eaf0;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(30, 39, 97, 0.97);
+    backdrop-filter: blur(12px);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+    border-bottom: 2px solid var(--coral);
+  }
+  .nav-logo img {
+    height: 38px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    background: var(--navy);
+    display: flex; align-items: center;
+    padding: 100px 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-bg-shape {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.07;
+  }
+  .hero-bg-shape-1 {
+    width: 600px; height: 600px;
+    background: var(--coral);
+    top: -200px; right: -100px;
+  }
+  .hero-bg-shape-2 {
+    width: 300px; height: 300px;
+    background: var(--gold);
+    bottom: 50px; left: -80px;
+  }
+  .hero-grid {
+    max-width: 1100px; margin: 0 auto;
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(249,97,103,0.15);
+    border: 1px solid rgba(249,97,103,0.4);
+    border-radius: 100px;
+    padding: 0.35rem 1rem;
+    font-size: 0.8rem; font-weight: 600;
+    color: var(--coral);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 1.5rem;
+  }
+  .hero-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 1.2rem;
+  }
+  .hero-title .accent { color: var(--coral); }
+  .hero-subtitle {
+    color: rgba(255,255,255,0.65);
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+  }
+  .hero-cta {
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    background: var(--coral);
+    color: white;
+    padding: 0.9rem 2rem;
+    border-radius: 100px;
+    font-weight: 600; font-size: 0.95rem;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 8px 32px rgba(249,97,103,0.4);
+  }
+  .hero-cta:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(249,97,103,0.5); }
+  .hero-stats {
+    display: flex; gap: 2rem; margin-top: 2.5rem;
+  }
+  .hero-stat { }
+  .hero-stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 2rem; font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+  }
+  .hero-stat-label {
+    font-size: 0.8rem;
+    color: rgba(255,255,255,0.5);
+    margin-top: 0.2rem;
+  }
+  .hero-visual {
+    position: relative;
+  }
+  .hero-card-stack {
+    position: relative;
+    height: 380px;
+  }
+  .hero-card {
+    position: absolute;
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+  }
+  .hero-card-main {
+    width: 280px; left: 50%; top: 30px;
+    transform: translateX(-50%);
+    background: var(--navy);
+    border: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-card-mini {
+    width: 190px;
+    background: white;
+    padding: 1rem 1.2rem;
+    border-radius: 12px;
+  }
+  .hero-card-mini-1 { left: -10px; top: 180px; transform: rotate(-3deg); }
+  .hero-card-mini-2 { right: -10px; top: 120px; transform: rotate(4deg); }
+  .hcm-label {
+    font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em;
+    color: rgba(255,255,255,0.5); text-transform: uppercase;
+    margin-bottom: 0.6rem;
+  }
+  .hcm-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1rem; font-weight: 700; color: white;
+    margin-bottom: 1rem;
+  }
+  .hcm-modules { display: flex; flex-direction: column; gap: 0.4rem; }
+  .hcm-mod {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.78rem; color: rgba(255,255,255,0.7);
+  }
+  .hcm-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--coral); flex-shrink: 0;
+  }
+  .mini-label {
+    font-size: 0.65rem; font-weight: 700; letter-spacing: 0.08em;
+    color: var(--coral); text-transform: uppercase; margin-bottom: 0.4rem;
+  }
+  .mini-val {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem; font-weight: 800; color: var(--navy);
+  }
+  .mini-sub { font-size: 0.72rem; color: var(--muted); margin-top: 0.2rem; }
+
+  /* ── SECTION BASE ── */
+  section { padding: 5rem 2rem; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .section-tag {
+    display: inline-block;
+    background: rgba(249,97,103,0.1);
+    color: var(--coral);
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 0.3rem 0.9rem; border-radius: 100px;
+    margin-bottom: 1rem;
+  }
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    font-weight: 800; letter-spacing: -0.03em;
+    color: var(--navy);
+    margin-bottom: 0.8rem;
+    line-height: 1.15;
+  }
+  .section-sub {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.7;
+    max-width: 560px;
+  }
+
+  /* ── MODULES SECTION ── */
+  #modulos { background: white; }
+  .modules-header { margin-bottom: 3rem; }
+  .modules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .module-card {
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    cursor: pointer;
+    background: white;
+  }
+  .module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(30,39,97,0.12);
+    border-color: var(--coral);
+  }
+  .module-card-top {
+    padding: 1.6rem 1.6rem 1rem;
+    display: flex; align-items: flex-start; gap: 1rem;
+  }
+  .module-num {
+    width: 44px; height: 44px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .mod-coral { background: rgba(249,97,103,0.12); color: var(--coral); }
+  .mod-navy { background: rgba(30,39,97,0.1); color: var(--navy); }
+  .module-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.0rem; font-weight: 700;
+    color: var(--navy); line-height: 1.3;
+    margin-bottom: 0.25rem;
+  }
+  .module-emoji { font-size: 1.3rem; }
+  .module-body { padding: 0 1.6rem 1.6rem; }
+  .module-points { list-style: none; }
+  .module-points li {
+    font-size: 0.82rem;
+    color: var(--muted);
+    padding: 0.3rem 0;
+    border-top: 1px solid var(--border);
+    display: flex; align-items: flex-start; gap: 0.5rem;
+    line-height: 1.5;
+  }
+  .module-points li::before {
+    content: "→";
+    color: var(--coral);
+    flex-shrink: 0;
+    font-weight: 600;
+    margin-top: 0.02rem;
+  }
+  .module-resource {
+    margin: 0.8rem 1.6rem 1.2rem;
+    padding: 0.6rem 0.9rem;
+    background: rgba(249,199,79,0.12);
+    border: 1px solid rgba(249,199,79,0.4);
+    border-radius: 8px;
+    font-size: 0.78rem; color: #92700a;
+    display: flex; align-items: center; gap: 0.4rem;
+  }
+
+  /* ── RESOURCES SECTION ── */
+  #recursos { background: var(--cream); }
+  .resources-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+  .resource-card {
+    background: white;
+    border-radius: 20px;
+    padding: 2rem 1.6rem;
+    border: 1.5px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s;
+    display: flex; flex-direction: column;
+    position: relative; overflow: hidden;
+  }
+  .resource-card::before {
+    content: "";
+    position: absolute; top: 0; left: 0; right: 0; height: 4px;
+  }
+  .rc-coral::before { background: var(--coral); }
+  .rc-navy::before { background: var(--navy); }
+  .rc-gold::before { background: var(--gold); }
+  .rc-teal::before { background: #0d9488; }
+  .resource-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 48px rgba(30,39,97,0.1);
+  }
+  .resource-icon {
+    font-size: 2.2rem; margin-bottom: 1rem;
+  }
+  .resource-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1rem; font-weight: 700;
+    color: var(--navy); margin-bottom: 0.5rem;
+  }
+  .resource-desc {
+    font-size: 0.85rem; color: var(--muted);
+    line-height: 1.6; flex: 1;
+    margin-bottom: 1.2rem;
+  }
+  .resource-items {
+    list-style: none;
+    margin-bottom: 1.5rem;
+    display: flex; flex-direction: column; gap: 0.3rem;
+  }
+  .resource-items li {
+    font-size: 0.78rem; color: var(--muted);
+    display: flex; align-items: center; gap: 0.4rem;
+  }
+  .resource-items li::before {
+    content: "✓";
+    color: #0d9488;
+    font-weight: 700;
+  }
+  .btn-download {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+    background: var(--navy);
+    color: white;
+    padding: 0.7rem 1.2rem;
+    border-radius: 10px;
+    font-size: 0.83rem; font-weight: 600;
+    text-decoration: none;
+    border: none; cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    width: 100%;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .btn-download:hover { background: var(--coral); transform: translateY(-1px); }
+  .btn-download.gold { background: var(--gold); color: var(--dark); }
+  .btn-download.gold:hover { background: #e5b33a; }
+
+  /* ── PRODUCT FINAL ── */
+  #producto {
+    background: var(--navy);
+    position: relative; overflow: hidden;
+  }
+  #producto::before {
+    content: "";
+    position: absolute;
+    width: 500px; height: 500px; border-radius: 50%;
+    background: var(--coral); opacity: 0.05;
+    top: -200px; right: -150px;
+  }
+  .product-inner {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center;
+  }
+  .product-tag {
+    display: inline-block;
+    background: rgba(249,199,79,0.15);
+    color: var(--gold);
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    padding: 0.3rem 0.9rem; border-radius: 100px;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(249,199,79,0.3);
+  }
+  .product-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-weight: 800; color: white;
+    line-height: 1.15; letter-spacing: -0.03em;
+    margin-bottom: 1rem;
+  }
+  .product-title span { color: var(--coral); }
+  .product-desc {
+    color: rgba(255,255,255,0.6);
+    line-height: 1.7; font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+  .product-checklist { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+  .product-checklist li {
+    display: flex; align-items: center; gap: 0.8rem;
+    color: rgba(255,255,255,0.85);
+    font-size: 0.92rem;
+  }
+  .check-icon {
+    width: 24px; height: 24px; border-radius: 50%;
+    background: rgba(249,97,103,0.2);
+    border: 1.5px solid var(--coral);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--coral); font-size: 0.7rem; font-weight: 700;
+    flex-shrink: 0;
+  }
+  .product-visual {
+    display: flex; justify-content: center; align-items: center;
+  }
+  .web-mockup {
+    background: white;
+    border-radius: 16px;
+    width: 100%; max-width: 380px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+  }
+  .mockup-bar {
+    background: #f1f3f9;
+    padding: 0.7rem 1rem;
+    display: flex; align-items: center; gap: 0.5rem;
+    border-bottom: 1px solid #e0e4ef;
+  }
+  .mockup-dot {
+    width: 10px; height: 10px; border-radius: 50%;
+  }
+  .mockup-url {
+    flex: 1; background: white;
+    border-radius: 6px; padding: 0.3rem 0.8rem;
+    font-size: 0.72rem; color: var(--muted);
+    border: 1px solid #dde1ef;
+    margin: 0 0.5rem;
+  }
+  .mockup-body { padding: 1.2rem; }
+  .mockup-hero-bar {
+    background: var(--navy);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 0.8rem;
+  }
+  .mock-h { height: 10px; border-radius: 4px; background: rgba(255,255,255,0.3); margin-bottom: 0.5rem; }
+  .mock-h.w80 { width: 80%; }
+  .mock-h.w60 { width: 60%; }
+  .mock-h.w40 { width: 40%; background: var(--coral); }
+  .mockup-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 0.5rem; margin-bottom: 0.8rem;
+  }
+  .mockup-block {
+    height: 60px; border-radius: 6px;
+    background: #f1f3f9; border: 1px solid #e0e4ef;
+  }
+  .mockup-block.accent { background: rgba(249,97,103,0.1); border-color: rgba(249,97,103,0.3); }
+  .mock-line {
+    height: 8px; border-radius: 4px;
+    background: #e8ecf5; margin-bottom: 0.4rem;
+  }
+  .mock-line.w70 { width: 70%; }
+  .mock-line.w90 { width: 90%; }
+  .mock-line.w50 { width: 50%; }
+
+  /* ── CONTACT SECTION ── */
+  #contacto {
+    background: var(--navy);
+    padding: 4rem 2rem;
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  .contact-info-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+    margin-bottom: 2rem;
+  }
+  .contact-icon-wrap {
+    width: 46px; height: 46px; border-radius: 50%;
+    background: rgba(249,97,103,0.15);
+    border: 1.5px solid rgba(249,97,103,0.4);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; flex-shrink: 0;
+  }
+  .contact-label {
+    font-size: 0.72rem; font-weight: 700;
+    letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--coral); margin-bottom: 0.4rem;
+  }
+  .contact-value {
+    color: rgba(255,255,255,0.85);
+    font-size: 0.92rem;
+    line-height: 1.7;
+  }
+  .contact-value strong { color: white; font-weight: 600; }
+  .contact-divider {
+    width: 1px;
+    background: rgba(255,255,255,0.1);
+    align-self: stretch;
+  }
+  @media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+    .contact-divider { display: none; }
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--dark);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    color: rgba(255,255,255,0.4);
+    font-size: 0.83rem;
+  }
+  footer strong { color: var(--coral); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate { animation: fadeUp 0.6s ease forwards; }
+  .delay-1 { animation-delay: 0.1s; opacity: 0; }
+  .delay-2 { animation-delay: 0.2s; opacity: 0; }
+  .delay-3 { animation-delay: 0.3s; opacity: 0; }
+  .delay-4 { animation-delay: 0.4s; opacity: 0; }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    display: none;
+    position: fixed; inset: 0; z-index: 200;
+    background: rgba(10,14,40,0.75);
+    backdrop-filter: blur(6px);
+    align-items: center; justify-content: center;
+    padding: 1rem;
+  }
+  .modal-overlay.open { display: flex; }
+  .modal {
+    background: white;
+    border-radius: 20px;
+    max-width: 540px; width: 100%;
+    max-height: 90vh; overflow-y: auto;
+    box-shadow: 0 40px 100px rgba(0,0,0,0.4);
+    animation: fadeUp 0.3s ease;
+  }
+  .modal-header {
+    background: var(--navy);
+    padding: 1.6rem 2rem;
+    border-radius: 20px 20px 0 0;
+    display: flex; justify-content: space-between; align-items: flex-start;
+  }
+  .modal-header-num {
+    font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em;
+    color: var(--coral); text-transform: uppercase; margin-bottom: 0.4rem;
+  }
+  .modal-header-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.3rem; font-weight: 800; color: white;
+  }
+  .modal-close {
+    background: rgba(255,255,255,0.1);
+    border: none; border-radius: 50%;
+    width: 32px; height: 32px;
+    color: white; font-size: 1.1rem;
+    cursor: pointer; display: flex; align-items: center; justify-content: center;
+    transition: background 0.2s; flex-shrink: 0; margin-left: 1rem;
+  }
+  .modal-close:hover { background: rgba(249,97,103,0.4); }
+  .modal-body { padding: 1.8rem 2rem; }
+  .modal-section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 0.8rem; font-weight: 700;
+    color: var(--coral); letter-spacing: 0.08em;
+    text-transform: uppercase; margin-bottom: 0.8rem;
+  }
+  .modal-list { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin-bottom: 1.5rem; }
+  .modal-list li {
+    display: flex; align-items: flex-start; gap: 0.6rem;
+    font-size: 0.9rem; color: #374151; line-height: 1.5;
+    padding-bottom: 0.5rem; border-bottom: 1px solid #f3f4f6;
+  }
+  .modal-list li span { color: var(--coral); font-weight: 700; flex-shrink: 0; }
+  .modal-resource-box {
+    background: rgba(249,199,79,0.1);
+    border: 1.5px solid rgba(249,199,79,0.4);
+    border-radius: 10px; padding: 1rem 1.2rem;
+    font-size: 0.85rem; color: #78610a;
+    display: flex; align-items: center; gap: 0.6rem;
+  }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    .product-inner { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo"><img src="data:image/jpeg;base64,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" alt="UNIB.E - Universidad Iberoamericana del Ecuador"></div>
+  <ul class="nav-links">
+    <li><a href="#modulos">Módulos</a></li>
+    <li><a href="#recursos">Recursos</a></li>
+    <li><a href="#producto">Producto Final</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-shape hero-bg-shape-1"></div>
+  <div class="hero-bg-shape hero-bg-shape-2"></div>
+  <div class="hero-grid container">
+    <div>
+      <div class="hero-badge animate delay-1">🚀 Curso para Emprendedores</div>
+      <h1 class="hero-title animate delay-2">
+        Crea tu<br><span class="accent">Página Web</span><br>desde Cero
+      </h1>
+      <p class="hero-subtitle animate delay-3">
+        Sin experiencia técnica. Sin programar. Al finalizar tendrás una web real, funcional y publicada que representa tu negocio en internet.
+      </p>
+      <a href="#modulos" class="hero-cta animate delay-4">
+        Ver los módulos →
+      </a>
+      <div class="hero-stats animate delay-4">
+        <div class="hero-stat">
+          <div class="hero-stat-num">8</div>
+          <div class="hero-stat-label">Módulos</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">4</div>
+          <div class="hero-stat-label">Recursos</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-num">1</div>
+          <div class="hero-stat-label">Web publicada</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card-stack">
+        <div class="hero-card hero-card-main">
+          <div class="hcm-label">Tu curso</div>
+          <div class="hcm-title">Creación de Páginas Web</div>
+          <div class="hcm-modules">
+            <div class="hcm-mod"><span class="hcm-dot"></span>Dominio y Hosting</div>
+            <div class="hcm-mod"><span class="hcm-dot"></span>Plataformas No Code</div>
+            <div class="hcm-mod"><span class="hcm-dot"></span>Diseño Visual</div>
+            <div class="hcm-mod"><span class="hcm-dot"></span>Formularios y Contacto</div>
+            <div class="hcm-mod"><span class="hcm-dot"></span>Publicación ✓</div>
+          </div>
+        </div>
+        <div class="hero-card hero-card-mini hero-card-mini-1">
+          <div class="mini-label">Módulos</div>
+          <div class="mini-val">8</div>
+          <div class="mini-sub">completamente gratis</div>
+        </div>
+        <div class="hero-card hero-card-mini hero-card-mini-2">
+          <div class="mini-label">Resultado</div>
+          <div class="mini-val">🌐</div>
+          <div class="mini-sub">web publicada</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MÓDULOS -->
+<section id="modulos">
+  <div class="container">
+    <div class="modules-header">
+      <div class="section-tag">Contenido del Curso</div>
+      <h2 class="section-title">Los 8 Módulos del Curso</h2>
+      <p class="section-sub">Haz clic en cualquier módulo para ver el contenido completo y el recurso incluido.</p>
+    </div>
+    <div class="modules-grid" id="modulesGrid"></div>
+  </div>
+</section>
+
+<!-- RECURSOS -->
+<section id="recursos">
+  <div class="container">
+    <div class="section-tag">Material de Apoyo</div>
+    <h2 class="section-title">Recursos Descargables</h2>
+    <p class="section-sub">Todos los materiales que necesitas para completar el curso, disponibles para descargar.</p>
+    <div class="resources-grid">
+
+      <div class="resource-card rc-coral">
+        <div class="resource-icon">🖼️</div>
+        <div class="resource-title">Mockups Web</div>
+        <div class="resource-desc">Plantillas visuales de diseño listas para personalizar con el contenido de tu negocio.</div>
+        <ul class="resource-items">
+          <li>Landing page básica</li>
+          <li>Página de servicios</li>
+          <li>Página de contacto</li>
+          <li>Portafolio simple</li>
+        </ul>
+        <a class="btn-download" href="recursos/mockups-web.txt" download>⬇ Descargar Mockups</a>
+      </div>
+
+      <div class="resource-card rc-navy">
+        <div class="resource-icon">🎨</div>
+        <div class="resource-title">Plantillas Visuales</div>
+        <div class="resource-desc">Paletas de colores, combinaciones tipográficas y guías de estilo para tu marca.</div>
+        <ul class="resource-items">
+          <li>10 paletas de colores</li>
+          <li>Combinaciones de fuentes</li>
+          <li>Guía de estilo básica</li>
+          <li>Ejemplos por industria</li>
+        </ul>
+        <a class="btn-download" href="recursos/plantillas-visuales.txt" download>⬇ Descargar Plantillas</a>
+      </div>
+
+      <div class="resource-card rc-gold">
+        <div class="resource-icon">📸</div>
+        <div class="resource-title">Capturas de Plataformas</div>
+        <div class="resource-desc">Guías visuales paso a paso de las principales plataformas no code para crear tu web.</div>
+        <ul class="resource-items">
+          <li>Guía Wix paso a paso</li>
+          <li>Guía Squarespace</li>
+          <li>Guía WordPress.com</li>
+          <li>Tabla comparativa</li>
+        </ul>
+        <a class="btn-download gold" href="recursos/guia-plataformas.txt" download>⬇ Descargar Guías</a>
+      </div>
+
+      <div class="resource-card rc-teal">
+        <div class="resource-icon">✅</div>
+        <div class="resource-title">Checklists Descargables</div>
+        <div class="resource-desc">Listas de verificación para cada etapa: estructura, lanzamiento y mantenimiento mensual.</div>
+        <ul class="resource-items">
+          <li>Checklist de estructura</li>
+          <li>Checklist de lanzamiento</li>
+          <li>Checklist mensual</li>
+          <li>Checklist de SEO básico</li>
+        </ul>
+        <a class="btn-download" href="recursos/checklists.txt" download>⬇ Descargar Checklists</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTO FINAL -->
+<section id="producto">
+  <div class="container">
+    <div class="product-inner">
+      <div>
+        <div class="product-tag">🎯 Producto Final</div>
+        <h2 class="product-title">Tu web estará <span>publicada</span> al terminar</h2>
+        <p class="product-desc">No solo aprenderás conceptos — construirás una página web real con dominio propio que estará visible para todo el mundo.</p>
+        <ul class="product-checklist">
+          <li><span class="check-icon">✓</span> Página web publicada con tu contenido real</li>
+          <li><span class="check-icon">✓</span> Dominio personalizado configurado</li>
+          <li><span class="check-icon">✓</span> Formulario de contacto funcional</li>
+          <li><span class="check-icon">✓</span> Diseño adaptado a tu marca</li>
+          <li><span class="check-icon">✓</span> HTTPS activado (candado de seguridad)</li>
+          <li><span class="check-icon">✓</span> Optimizada para aparecer en Google</li>
+        </ul>
+      </div>
+      <div class="product-visual">
+        <div class="web-mockup">
+          <div class="mockup-bar">
+            <div class="mockup-dot" style="background:#ff5f57"></div>
+            <div class="mockup-dot" style="background:#febc2e"></div>
+            <div class="mockup-dot" style="background:#28c840"></div>
+            <div class="mockup-url">www.tunegocio.com</div>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-hero-bar">
+              <div class="mock-h w80"></div>
+              <div class="mock-h w60"></div>
+              <div class="mock-h w40"></div>
+            </div>
+            <div class="mockup-grid">
+              <div class="mockup-block accent"></div>
+              <div class="mockup-block"></div>
+              <div class="mockup-block"></div>
+              <div class="mockup-block accent"></div>
+            </div>
+            <div class="mock-line w90"></div>
+            <div class="mock-line w70"></div>
+            <div class="mock-line w50"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="contact-grid">
+    <div>
+      <div class="section-tag" style="background:rgba(249,199,79,0.15);color:var(--gold);border:1px solid rgba(249,199,79,0.3);">Información de Contacto</div>
+      <h2 class="section-title" style="color:white;margin-bottom:2rem;">¿Tienes alguna pregunta?</h2>
+
+      <div class="contact-info-block">
+        <div class="contact-icon-wrap">📍</div>
+        <div>
+          <div class="contact-label">Dirección</div>
+          <div class="contact-value">
+            <strong>José Queri y Av. Eloy Alfaro</strong><br>
+            Quito – Ecuador
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-info-block">
+        <div class="contact-icon-wrap">📞</div>
+        <div>
+          <div class="contact-label">Teléfonos</div>
+          <div class="contact-value">
+            <strong>Admisiones:</strong> 02 4536375<br>
+            <strong>Consultorio Jurídico Gratuito:</strong> 02 4536962<br>
+            <strong>Recepción:</strong> 02 3945326<br>
+            <strong>Posgrado:</strong> 0983395937
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-divider"></div>
+
+    <div style="display:flex;align-items:center;justify-content:center;">
+      <div style="text-align:center;">
+        <img src="data:image/jpeg;base64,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" 
+             alt="UNIB.E" style="height:80px;width:auto;margin-bottom:1.5rem;filter:brightness(0) invert(1);">
+        <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.7;max-width:280px;margin:0 auto;">
+          Universidad Iberoamericana del Ecuador.<br>Formando líderes con visión emprendedora.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>UNIB.E – Universidad Iberoamericana del Ecuador</strong> &nbsp;·&nbsp; José Queri y Av. Eloy Alfaro, Quito–Ecuador &nbsp;·&nbsp; Admisiones: 02 4536375</p>
+  <p style="margin-top:0.4rem;">Curso creado por <strong>Mateo Sebastian Reinoso Montenegro</strong> · Creación de Páginas Web para Emprendedores</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <div>
+        <div class="modal-header-num" id="modalNum"></div>
+        <div class="modal-header-title" id="modalTitle"></div>
+      </div>
+      <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section-title">Contenido del módulo</div>
+      <ul class="modal-list" id="modalList"></ul>
+      <div class="modal-resource-box" id="modalResource"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const modules = [
+  {
+    num: 1, emoji: "💡", title: "¿Qué es una página web?",
+    color: "coral",
+    subtitle: "Fundamentos para emprendedores sin experiencia técnica",
+    points: [
+      "Definición de página web y sitio web: qué son y en qué se diferencian",
+      "Para qué sirve tener una web como emprendedor: visibilidad, ventas, credibilidad",
+      "Tipos de páginas web: landing page, portafolio, tienda online, blog",
+      "Diferencia entre página web y redes sociales: por qué necesitas las dos",
+      "Ejemplos reales de emprendedores con presencia web exitosa",
+      "Expectativas del curso: qué vas a construir al finalizar",
+    ],
+    resource: "📸 Capturas de páginas web reales de referencia por tipo de negocio"
+  },
+  {
+    num: 2, emoji: "🌐", title: "Dominio y Hosting explicados fácil",
+    color: "navy",
+    subtitle: "Entiende dónde vive tu página web y cómo se llama",
+    points: [
+      "¿Qué es un dominio? Tu nombre en internet: www.tunegocio.com",
+      "¿Qué es el hosting? El espacio donde se guarda tu web",
+      "Cómo elegir un buen nombre de dominio para tu negocio",
+      "Plataformas para comprar dominio: Namecheap, Google Domains, GoDaddy",
+      "Hosting gratuito vs. de pago: opciones reales y recomendaciones",
+      "Cómo conectar tu dominio con tu hosting paso a paso",
+    ],
+    resource: "🖼️ Guía visual comparativa de plataformas de dominio y hosting"
+  },
+  {
+    num: 3, emoji: "🛠️", title: "Plataformas No Code / Low Code",
+    color: "coral",
+    subtitle: "Crea páginas profesionales sin saber programar",
+    points: [
+      "¿Qué es el movimiento No Code? Crear sin programar",
+      "Principales plataformas: Wix, Squarespace, WordPress.com, Webflow",
+      "Comparación de plataformas: facilidad, precio y funciones",
+      "¿Cuál elegir según tu tipo de negocio? Tabla de decisión práctica",
+      "Registro y primeros pasos en la plataforma que elijas",
+      "Ventajas y limitaciones de cada herramienta",
+    ],
+    resource: "📸 Capturas paso a paso de las 3 principales plataformas + tabla comparativa"
+  },
+  {
+    num: 4, emoji: "📐", title: "Estructura de una web efectiva",
+    color: "navy",
+    subtitle: "Organiza tu página para que los visitantes tomen acción",
+    points: [
+      "Las secciones clave de toda web: Inicio, Servicios, Sobre mí, Contacto",
+      "Qué es la arquitectura de información y por qué importa",
+      "Cómo guiar al usuario hacia la acción deseada (CTA: Call To Action)",
+      "Errores comunes de estructura que alejan clientes",
+      "Diseñando el mapa de tu sitio web antes de construirlo",
+      "Ejercicio práctico: Boceto (wireframe) de tu propia web",
+    ],
+    resource: "🖼️ Mockups web + plantillas de wireframe descargables"
+  },
+  {
+    num: 5, emoji: "🎨", title: "Diseño visual básico",
+    color: "coral",
+    subtitle: "Haz que tu web luzca profesional y coherente con tu marca",
+    points: [
+      "Principios básicos de diseño: contraste, alineación, repetición, proximidad",
+      "Cómo elegir colores para tu web: paletas y psicología del color",
+      "Tipografía web: qué fuentes usar y cuáles evitar",
+      "Imágenes profesionales gratis: Unsplash, Pexels, Freepik",
+      "Consistencia visual: crear una identidad coherente en todas las páginas",
+      "Canva para crear elementos visuales sin ser diseñador",
+    ],
+    resource: "🎨 Plantillas visuales: paletas de color + combinaciones tipográficas por industria"
+  },
+  {
+    num: 6, emoji: "📬", title: "Formularios y contacto",
+    color: "navy",
+    subtitle: "Conecta con tus clientes y no pierdas ninguna oportunidad",
+    points: [
+      "Por qué todo negocio necesita un formulario de contacto activo",
+      "Crear formularios en tu plataforma web paso a paso",
+      "Campos esenciales: nombre, email, teléfono, mensaje",
+      "Integraciones con email: recibir notificaciones en tu correo automáticamente",
+      "WhatsApp Business: agregar botón de contacto directo en tu web",
+      "Política de privacidad básica: cumplir con la ley de protección de datos",
+    ],
+    resource: "✅ Checklist de formulario perfecto + plantilla de política de privacidad"
+  },
+  {
+    num: 7, emoji: "🚀", title: "Publicación del sitio",
+    color: "coral",
+    subtitle: "Lleva tu página web al mundo: de borrador a en línea",
+    points: [
+      "Revisión final antes de publicar: checklist de lanzamiento completo",
+      "Cómo conectar tu dominio personalizado a tu plataforma",
+      "Configurar SSL gratuito (candado HTTPS de seguridad)",
+      "Optimización básica de velocidad de carga de tu web",
+      "SEO básico: título, descripción y palabras clave de tu página",
+      "¡Publicar! Y cómo compartir tu nueva web con el mundo",
+    ],
+    resource: "✅ Checklist de lanzamiento descargable: 20 puntos antes de publicar"
+  },
+  {
+    num: 8, emoji: "🔧", title: "Mantenimiento básico",
+    color: "navy",
+    subtitle: "Mantén tu web funcionando perfectamente después del lanzamiento",
+    points: [
+      "Actualización de contenido: cómo editar textos e imágenes fácilmente",
+      "Revisión periódica: checklist mensual de salud de tu web",
+      "Copias de seguridad (backups): cómo proteger tu trabajo",
+      "Monitoreo básico con Google Analytics: quién visita tu web",
+      "Solución de problemas comunes: imágenes rotas, links caídos",
+      "Planificación de mejoras: cómo hacer crecer tu web junto a tu negocio",
+    ],
+    resource: "✅ Checklist mensual de mantenimiento + guía de Google Analytics para principiantes"
+  },
+];
+
+// Render module cards
+const grid = document.getElementById('modulesGrid');
+modules.forEach(m => {
+  const card = document.createElement('div');
+  card.className = 'module-card';
+  card.onclick = () => openModal(m);
+  card.innerHTML = `
+    <div class="module-card-top">
+      <div class="module-num ${m.color === 'coral' ? 'mod-coral' : 'mod-navy'}">${m.num}</div>
+      <div>
+        <div class="module-title">${m.emoji} ${m.title}</div>
+      </div>
+    </div>
+    <div class="module-body">
+      <ul class="module-points">
+        ${m.points.slice(0,3).map(p => `<li>${p}</li>`).join('')}
+      </ul>
+    </div>
+    <div class="module-resource">📦 ${m.resource}</div>
+  `;
+  grid.appendChild(card);
+});
+
+// Modal
+function openModal(m) {
+  document.getElementById('modalNum').textContent = `MÓDULO ${m.num}`;
+  document.getElementById('modalTitle').textContent = `${m.emoji} ${m.title}`;
+  document.getElementById('modalList').innerHTML = m.points.map(p => `<li><span>→</span>${p}</li>`).join('');
+  document.getElementById('modalResource').innerHTML = `📦 <strong>Recurso incluido:</strong> ${m.resource}`;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModalDirect() {
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow = '';
+}
+function closeModal(e) {
+  if (e.target === document.getElementById('modalOverlay')) closeModalDirect();
+}
+
+// Download via real file links - no JS needed
+
+</script>
+</body>
+</html>

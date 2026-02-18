@@ -1,0 +1,54 @@
+CHECKLISTS - Curso: Creación de Páginas Web para Emprendedores
+UNIB.E - Universidad Iberoamericana del Ecuador
+===============================================================
+
+✅ CHECKLIST DE ESTRUCTURA (antes de diseñar)
+──────────────────────────────────────────────
+□ Definí el objetivo principal de mi web (vender, informar, captar leads)
+□ Identifiqué mi público objetivo (edad, intereses, necesidades)
+□ Decidí qué páginas necesito (Inicio, Servicios, Sobre mí, Contacto)
+□ Hice un boceto en papel de cada página
+□ Tengo claro qué acción quiero que tome el visitante
+□ Preparé los textos principales (título, descripción, servicios)
+□ Tengo fotos de calidad (propias o de banco de imágenes)
+□ Definí mi paleta de colores y fuentes
+
+✅ CHECKLIST DE LANZAMIENTO (antes de publicar)
+────────────────────────────────────────────────
+□ Revisé todas las páginas en computadora
+□ Revisé todas las páginas en celular
+□ Todos los textos están sin errores ortográficos
+□ Todas las imágenes cargan correctamente
+□ Todos los botones y links funcionan
+□ El formulario de contacto envía mensajes correctamente
+□ Agregué mi email de contacto visible
+□ El dominio personalizado está conectado
+□ El SSL (HTTPS) está activado y funciona
+□ Completé el título y descripción SEO de cada página
+□ Agregué el favicon (ícono del navegador)
+□ Eliminé todo el contenido de ejemplo de la plantilla
+□ Verifiqué que mis redes sociales están enlazadas
+□ Hice una prueba de velocidad (Google PageSpeed)
+□ Publiqué y compartí con 5 personas para feedback
+
+✅ CHECKLIST MENSUAL DE MANTENIMIENTO
+───────────────────────────────────────
+□ Revisé que todas las páginas carguen correctamente
+□ Actualicé información de precios/servicios si cambió algo
+□ Verifiqué que el formulario de contacto sigue funcionando
+□ Respondí todos los mensajes recibidos
+□ Hice una copia de seguridad (backup) del sitio
+□ Revisé las métricas en Google Analytics
+□ Actualicé las fotos si es necesario
+□ Verifiqué que el dominio y hosting estén pagados
+
+✅ CHECKLIST DE SEO BÁSICO
+────────────────────────────
+□ Cada página tiene un título único y descriptivo
+□ Cada página tiene una meta descripción de 150 caracteres
+□ Las imágenes tienen texto alternativo (alt text) descriptivo
+□ Los títulos están organizados (H1 > H2 > H3)
+□ Mi web está registrada en Google Search Console
+□ Tengo al menos un link externo apuntando a mi web
+□ La velocidad de carga es menor a 3 segundos
+□ Mi web tiene contenido original y relevante para mi negocio

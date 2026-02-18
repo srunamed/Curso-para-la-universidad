@@ -1,0 +1,51 @@
+GUÍA DE PLATAFORMAS - Curso: Creación de Páginas Web para Emprendedores
+UNIB.E - Universidad Iberoamericana del Ecuador
+=========================================================================
+
+COMPARATIVA DE PLATAFORMAS NO CODE
+────────────────────────────────────
+                    WIX           SQUARESPACE    WORDPRESS.COM
+Facilidad:          ★★★★★         ★★★★           ★★★
+Diseño:             ★★★★          ★★★★★          ★★★★
+Precio mensual:     $0 - $45      $16 - $49      $0 - $45
+Dominio gratis:     1er año       1er año        No (plan básico)
+Ecommerce:          Sí            Sí             Sí (plan pago)
+Herramientas SEO:   Buenas        Muy buenas     Excelentes
+Soporte:            Chat/email    Chat/email     Foros
+
+RECOMENDACIÓN POR TIPO DE NEGOCIO:
+• Portafolio / Freelancer  → Squarespace (mejor diseño)
+• Tienda online pequeña    → Wix (más fácil)
+• Blog / Contenido         → WordPress.com (mejor SEO)
+• Cualquier emprendimiento → Wix (más versátil)
+
+PASOS PARA CREAR TU WEB EN WIX
+──────────────────────────────────
+1. Ve a wix.com y crea una cuenta gratuita
+2. Clic en "Crear nuevo sitio"
+3. Elige si quieres que la IA diseñe o hacerlo manualmente
+4. Selecciona la categoría de tu negocio
+5. Elige una plantilla que se parezca a lo que buscas
+6. Personaliza: colores, fuentes, logo
+7. Agrega tus páginas: Inicio, Servicios, Contacto
+8. Conecta tu dominio (Settings > Domains)
+9. Publica con el botón "Publicar" arriba a la derecha
+
+PASOS PARA CREAR TU WEB EN SQUARESPACE
+─────────────────────────────────────────
+1. Ve a squarespace.com y empieza prueba gratuita
+2. Elige una plantilla de tu industria
+3. Personaliza con el editor visual de la izquierda
+4. Agrega/elimina secciones según necesites
+5. Sube tu logo y configura colores en "Diseño"
+6. Agrega contenido a cada página
+7. Conecta tu dominio en "Ajustes > Dominios"
+8. Activa SSL en "Ajustes > Avanzado > SSL"
+9. Publica cuando estés listo
+
+ERRORES COMUNES A EVITAR:
+• No usar demasiadas fuentes o colores distintos
+• No publicar sin revisar en móvil primero
+• No olvidar agregar información de contacto visible
+• No dejar páginas o secciones de ejemplo sin editar
+• No publicar sin tener al menos 3 páginas completas

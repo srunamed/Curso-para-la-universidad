@@ -1,0 +1,42 @@
+MOCKUPS WEB - Curso: Creación de Páginas Web para Emprendedores
+UNIB.E - Universidad Iberoamericana del Ecuador
+===============================================================
+
+PLANTILLA 1: LANDING PAGE BÁSICA
+─────────────────────────────────
+Secciones:
+□ HERO: Título principal + subtítulo + botón de acción (CTA)
+□ SOBRE MÍ/NOSOTROS: Quiénes somos y por qué elegir tu negocio
+□ SERVICIOS/PRODUCTOS: Lista o grilla de lo que ofreces
+□ TESTIMONIOS: 2-3 opiniones de clientes
+□ CONTACTO: Formulario + datos de contacto
+□ FOOTER: Redes sociales + copyright
+
+PLANTILLA 2: PÁGINA DE SERVICIOS
+──────────────────────────────────
+□ Header con nombre del servicio + descripción corta
+□ Grilla de 3 o 4 servicios con ícono, título y descripción
+□ Precios (opcional): tabla simple de planes
+□ FAQ: 3-5 preguntas frecuentes
+□ CTA final: "Contáctame" o "Agenda una llamada"
+
+PLANTILLA 3: PORTAFOLIO SIMPLE
+────────────────────────────────
+□ Hero: Tu nombre + especialidad + foto profesional
+□ Habilidades: Lista visual de skills o tecnologías
+□ Proyectos: Grilla de trabajos con imagen + descripción
+□ Experiencia: Timeline simple de trabajo/educación
+□ Contacto: Formulario + LinkedIn + email
+
+PLANTILLA 4: PÁGINA DE CONTACTO
+─────────────────────────────────
+□ Título: "¡Hablemos!" o "Contacta con nosotros"
+□ Formulario: Nombre | Email | Teléfono | Mensaje | Botón enviar
+□ Información alternativa: WhatsApp | Email directo | Ubicación
+□ Mapa (opcional): Google Maps embebido
+□ Redes sociales: Íconos con links
+
+NOTAS IMPORTANTES:
+• Todos los mockups son adaptables a tu plataforma (Wix, Squarespace, etc.)
+• Usa colores de tu marca en lugar de los colores de ejemplo
+• Las secciones marcadas con (opcional) puedes omitirlas si no aplican
